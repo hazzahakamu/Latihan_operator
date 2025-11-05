@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latian_operator</title>
+</head>
+<body>
+    <script>
+    // no 1
+    let membayar = true;
+    let ikutUjian = membayar && true;
+
+    if (ikutUjian) {
+        console.log("Anda sudah membayar dan dapat mengikuti ujian");
+    } else 
+    {
+        console.log("Maaf, Anda belum dapat mengikuti ujian karena belum bayar");
+    }
+
+    // no 2
+    let mendapatIzin = true;
+    let bermainGame = mendapatIzin || true;
+
+    if (bermainGame) {
+        console.log("Anda bisa memainkan game ini");
+    } else {
+        console.log("Maaf, Anda harus membuat Email terlebih dahulu");
+    }
+
+    //no 3
+    let Login = false;
+    let izinLogin = !true;
+
+    if (izinLogin) {
+        console.log("Anda Bisa Login");
+    } else {
+        console.log("Maaf, anda ditolak ");
+    }
+    </script>
+</body>
+</html>
+    </script>
+</body>
+</html>
